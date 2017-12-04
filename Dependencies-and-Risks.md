@@ -16,7 +16,7 @@ The UI must react appropriately as it was programmed. If a user clicks on the ta
 * [Firebase](https://firebase.google.com/docs/?authuser=1)
 * [Imgur](https://apidocs.imgur.com/)
 * [Android V4 Support Library](https://developer.android.com/topic/libraries/support-library/index.html)
-
+* [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart/wiki/Getting-Started)
 
 ## Toolset
 * CircleCI
