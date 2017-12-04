@@ -17,7 +17,7 @@ This diagram shows the step by step process of actions carried out by the indivi
 ![](http://i1249.photobucket.com/albums/hh515/trino2/Caregiver-UML_zpsip2wwuku.png) 
 Caregiver class interacts with the class for the Notifications DB class that interacts with the database class for the user. It also interacts with the Message DB that will interact with User Db.
 # Class Diagram 2: Individual
-![](https://i.imgur.com/k1JYiUT.jpg)  
+![](https://i.imgur.com/CvUa3T4.jpg)  
 A layout of the various classes used within the application and their defined relationships.
 # Sequence Diagram 1: Caregiver 
 ![](http://i68.tinypic.com/2cqgzeo.png)  
