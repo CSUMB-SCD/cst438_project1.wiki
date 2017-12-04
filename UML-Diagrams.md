@@ -10,7 +10,7 @@ This Use Case depicts the interaction among Individual and Caregiver in regards 
 ![](http://i1249.photobucket.com/albums/hh515/trino2/Caregiver-Activity-Diagram_zpssc8dsykh.png)  
 The user of the app would be faced with a binary decision of logging in or make a new account. If the user of the app logs in then the app would authenticate the user and will log in successfully or a error message would appear and send the user back to the beginning. If log in is successful then a welcome page would appear and then display the progress of the Autistic user. The caregiver will then have a choice to create new task or create a notification of its autistic user.
 # Activity Diagram 2: Individual with Autism
-![](https://imgur.com/a/5bOv4)  
+![](https://i.imgur.com/72cSgfH.jpg)  
 This diagram shows the step by step process of actions carried out by the individual and the various paths as a result of those actions.
 # Class Diagram 1: Caregiver
 
