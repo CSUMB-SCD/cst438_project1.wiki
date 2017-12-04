@@ -1,11 +1,11 @@
 ### 1. Signup Page
-* Signup with email (parent/caregiver) or key (individual)
+* Signup with email (parent/caregiver)
 * All users will be prompted to enter their username, password, email, and phone number (optional) upon sign 
-* Individuals with Autism will be prompted to enter a key that will connect their account with their respective caregiver’s account. 
+* Individuals with Autism will be prompted to enter the email of the caregiver who invited them to use the application. 
 
 ### 2. Login Page
 * Parents/caregivers are prompted for their email and password.
-* Individuals with Autism may login with their email/password or with their key.
+* Individuals with Autism may login with their email/password.
 * Users have the option to enable the “stay logged in” feature; otherwise, users will have to login every time they engage with the app.
 * Users have the option to save their login information so that the login form may be autocompleted for them.
 
@@ -79,8 +79,7 @@
 * Every so often, users will be prompted to complete mini assessment to assess the individual’s improvements over time.
 * This screen will behave similarly to the Assessment screen outlined in User Story 6 but will be more concise.
 
-### 11. Individual Interface: Social Skills Tab
+### 11. Individual Interface: Visual Assessment Tab
 * Users will be shown images of different emotions/scenarios and asked to describe which emotion is displayed.
-* User will also be given auditory examples of emotions/scenarios.
 * Users will be asked for the correct answer to these emotions/scenarios.
-* Users will have the option to interact visually (through images) or verbally (through voice).
+
