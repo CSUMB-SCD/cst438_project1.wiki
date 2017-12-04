@@ -25,7 +25,7 @@ A layout of the various classes used within the application and their defined re
 ![](http://i64.tinypic.com/6r4xlw.png)  
 # Wireframe
 ## Individual  
-![](https://i.imgur.com/GiJ5fy9.jpg)  
+![](https://i.imgur.com/CsxceXo.png)  
 ## Caregiver
 ### Notifications
 ![](https://i.imgur.com/lqkgNXG.jpg)  
