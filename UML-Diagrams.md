@@ -12,6 +12,7 @@ The user of the app would be faced with a binary decision of logging in or make 
 # Activity Diagram 2: Individual with Autism
 ![](https://i.imgur.com/72cSgfH.jpg)  
 Created by Simone Boyd
+
 This diagram shows the step by step process of actions carried out by the individual and the various paths as a result of those actions.
 # Class Diagram 1: Caregiver
 
@@ -21,6 +22,7 @@ Caregiver class interacts with the class for the Notifications DB class that int
 # Class Diagram 2: Individual
 ![](https://i.imgur.com/CvUa3T4.jpg)  
 Created by Simone Boyd
+
 A layout of the various classes used within the application and their defined relationships.
 # Sequence Diagram 1: Caregiver 
 ![](http://i68.tinypic.com/2cqgzeo.png)  
