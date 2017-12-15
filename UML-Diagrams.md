@@ -11,6 +11,7 @@ This Use Case depicts the interaction among Individual and Caregiver in regards 
 The user of the app would be faced with a binary decision of logging in or make a new account. If the user of the app logs in then the app would authenticate the user and will log in successfully or a error message would appear and send the user back to the beginning. If log in is successful then a welcome page would appear and then display the progress of the Autistic user. The caregiver will then have a choice to create new task or create a notification of its autistic user.
 # Activity Diagram 2: Individual with Autism
 ![](https://i.imgur.com/72cSgfH.jpg)  
+Created by Simone Boyd
 This diagram shows the step by step process of actions carried out by the individual and the various paths as a result of those actions.
 # Class Diagram 1: Caregiver
 
@@ -19,6 +20,7 @@ This diagram shows the step by step process of actions carried out by the indivi
 Caregiver class interacts with the class for the Notifications DB class that interacts with the database class for the user. It also interacts with the Message DB that will interact with User Db.
 # Class Diagram 2: Individual
 ![](https://i.imgur.com/CvUa3T4.jpg)  
+Created by Simone Boyd
 A layout of the various classes used within the application and their defined relationships.
 # Sequence Diagram 1: Caregiver 
 ![](http://i68.tinypic.com/2cqgzeo.png)  
@@ -27,6 +29,7 @@ A layout of the various classes used within the application and their defined re
 # Wireframe
 ## Individual  
 ![](https://i.imgur.com/CsxceXo.png)  
+Created by Simone Boyd
 ## Caregiver
 ### Notifications
 ![](https://i.imgur.com/lqkgNXG.jpg)  
