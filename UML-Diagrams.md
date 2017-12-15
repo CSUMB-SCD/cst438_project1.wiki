@@ -31,6 +31,6 @@ A layout of the various classes used within the application and their defined re
 ### Notifications
 ![](https://i.imgur.com/lqkgNXG.jpg)  
 ### Progress
-![](http://i1249.photobucket.com/albums/hh515/trino2/Progress-wireframe_zpskqar5vgg.png)  
+![progress-wireframe](https://user-images.githubusercontent.com/17002629/34027706-4e496322-e113-11e7-838c-47279fec877e.png)
 ### Settings
 ![](http://i66.tinypic.com/zm1uop.png)  
