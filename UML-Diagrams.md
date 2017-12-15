@@ -14,7 +14,8 @@ The user of the app would be faced with a binary decision of logging in or make 
 This diagram shows the step by step process of actions carried out by the individual and the various paths as a result of those actions.
 # Class Diagram 1: Caregiver
 
-![](http://i1249.photobucket.com/albums/hh515/trino2/Caregiver-UML_zpsip2wwuku.png) 
+![caregiver-class-uml-diagram](https://user-images.githubusercontent.com/17002629/34027590-8181f340-e112-11e7-8205-4dcd32c80df3.png)
+
 Caregiver class interacts with the class for the Notifications DB class that interacts with the database class for the user. It also interacts with the Message DB that will interact with User Db.
 # Class Diagram 2: Individual
 ![](https://i.imgur.com/CvUa3T4.jpg)  
